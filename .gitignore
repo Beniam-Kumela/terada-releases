@@ -1,0 +1,10 @@
+*.dmg
+*.app
+*.exe
+*.deb
+*.pkg
+*.AppImage
+*.pem
+*.key
+.DS_Store
+dist/

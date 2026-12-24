@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "platforms": {
+    "macos-arm64": {
+      "status": "pending",
+      "version": null,
+      "release_date": null,
+      "download_url": null,
+      "size_bytes": null,
+      "sha256": null,
+      "release_notes": {
+        "en": "",
+        "am": ""
+      }
+    },
+    "macos-x86_64": {
+      "status": "coming_soon"
+    },
+    "windows-x64": {
+      "status": "coming_soon"
+    },
+    "linux-amd64": {
+      "status": "coming_soon"
+    }
+  }
+}
