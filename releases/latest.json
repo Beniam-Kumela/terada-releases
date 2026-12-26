@@ -2,25 +2,56 @@
   "schema_version": 1,
   "platforms": {
     "macos-arm64": {
-      "status": "pending",
-      "version": null,
-      "release_date": null,
-      "download_url": null,
-      "size_bytes": null,
-      "sha256": null,
+      "status": "available",
+      "version": "0.4.0",
+      "release_date": "2026-12-26",
+      "download_url": "https://github.com/Beniam-Kumela/terada-releases/releases/download/v0.4.0/Terada-macOS-arm64-0.4.0.dmg",
+      "size_bytes": 937240416,
+      "sha256": "43bade6f023f1014e9fba1c466ed1fda3ae7e8623f48bbfac9b9a0cd64731e39",
       "release_notes": {
-        "en": "",
-        "am": ""
-      }
+        "en": "Terada 0.4.0 cross-platform release",
+        "am": "ተረዳ 0.4.0"
+      },
+      "notarized": false
     },
     "macos-x86_64": {
-      "status": "coming_soon"
+      "status": "available",
+      "version": "0.4.0",
+      "release_date": "2026-12-26",
+      "download_url": "https://github.com/Beniam-Kumela/terada-releases/releases/download/v0.4.0/Terada-macOS-x86_64-0.4.0.dmg",
+      "size_bytes": 779454007,
+      "sha256": "62a21b480944d329324770f68f885708c71805e28453376a0313d66bb2f0c1cb",
+      "release_notes": {
+        "en": "Terada 0.4.0 cross-platform release",
+        "am": "ተረዳ 0.4.0"
+      },
+      "notarized": false
     },
     "windows-x64": {
-      "status": "coming_soon"
+      "status": "available",
+      "version": "0.4.0",
+      "release_date": "2026-12-26",
+      "download_url": "https://github.com/Beniam-Kumela/terada-releases/releases/download/v0.4.0/Terada-Windows-x64-0.4.0-Setup.exe",
+      "size_bytes": 732765216,
+      "sha256": "b9a132eadbf6c4e9b01322a8607595f75a16db3dd68b5ac4a7cf8ea4032e2170",
+      "release_notes": {
+        "en": "Terada 0.4.0 cross-platform release",
+        "am": "ተረዳ 0.4.0"
+      },
+      "notarized": false
     },
     "linux-amd64": {
-      "status": "coming_soon"
+      "status": "available",
+      "version": "0.4.0",
+      "release_date": "2026-12-26",
+      "download_url": "https://github.com/Beniam-Kumela/terada-releases/releases/download/v0.4.0/terada_0.4.0_amd64.deb",
+      "size_bytes": 753645540,
+      "sha256": "d70adfa102d2104d26b2371a7c513171d698ad6303535bc9dc2f75706b69b163",
+      "release_notes": {
+        "en": "Terada 0.4.0 cross-platform release",
+        "am": "ተረዳ 0.4.0"
+      },
+      "notarized": false
     }
   }
 }
